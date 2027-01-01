@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/topo.svg" width="100%" alt="Matheus Wallace, desenvolvedor front-end e criador de jogos" />
+  <img src="assets/topo.svg" width="100%" alt="Matheus Wallace, desenvolvedor front-end e game dev" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=700&lines=Fa%C3%A7o+jogos+que+rodam+no+navegador%2C+no+PC+e+no+celular;L%C3%ADder+de+equipe+%C2%B7+2%C2%BA+lugar+nacional+na+Superliga+X;Hackathons+%C2%B7+Interc%C3%A2mbio+na+China" alt="Jogos, liderança, hackathons e intercâmbio" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=700&lines=Fa%C3%A7o+jogos+que+rodam+no+navegador%2C+no+PC+e+no+celular;Desenvolvedor+Front-end+%C2%B7+Game+Dev;Hackathons+%C2%B7+Interc%C3%A2mbio+na+China" alt="Jogos, front-end, hackathons e intercâmbio" />
   <br/>
   <img src="assets/michael-kaiser-the-imperor.gif" width="440" alt="Michael Kaiser" />
 </div>
@@ -14,7 +14,7 @@
 
 Desenvolvedor front-end e graduando em **Sistemas de Computação**. Construo interfaces modernas com **React** e **Tailwind CSS**, uso **Python** em back-end e automações e levo a programação até onde ela fica mais divertida: **jogos**, com 3D, multijogador e versão para celular.
 
-Gosto de liderar e de tirar uma ideia do papel em equipe. Em 2026 fiz **intercâmbio na China**, na **Universidade Normal de Fujian**, em Fuzhou, pelo programa **Piauí para o Mundo**.
+Em 2026 fiz **intercâmbio na China**, na **Universidade Normal de Fujian**, em Fuzhou, pelo programa **Piauí para o Mundo**.
 
 <br clear="right"/>
 
@@ -24,53 +24,29 @@ Gosto de liderar e de tirar uma ideia do papel em equipe. Em 2026 fiz **intercâ
 
 | | Conquista |
 |:--:|---|
-| 🥈 | **2º lugar na Superliga X**, torneio universitário nacional de administração de empresas, como **líder da equipe** |
 | 🏆 | **Vencedor do Piauí para o Mundo**, modalidade Universidade |
 | 🌏 | **Intercâmbio na China**, Universidade Normal de Fujian, Fuzhou (2026) |
 | ⚡ | Experiência em **hackathons** |
 
 <img src="assets/rosas.svg" width="100%" alt="" />
 
-## 🎮 Nossos jogos
+## 🎮 Game dev
 
-> Os três estão em repositórios privados, ainda em desenvolvimento.
+### 🩸 Alex Horrors · TypeScript · Three.js · Node.js · WebSocket
 
-### 🩸 Alex Horrors
-**Terror cooperativo em primeira pessoa, direto no navegador.** Até 4 agentes saem para capturar o que não devia existir, e depois precisam dar comida para ele.
+**Terror cooperativo em primeira pessoa, direto no navegador.** Até 4 agentes saem para capturar o que não devia existir.
 
-- Criaturas que ouvem, farejam e caçam, com bots que jogam junto
-- Servidor que decide as regras, conversa por voz e base com câmeras e radar
-- Modelos, texturas, sombras e efeitos feitos por código
+O mundo 3D é feito em **Three.js**, com modelos, texturas, sombras e efeitos gerados por código. Um servidor **Node.js** decide todas as regras e sincroniza os jogadores por **WebSocket**, mandando só o que mudou. As criaturas ouvem, farejam e caçam, e os bots se orientam com **Recast Navigation**. O projeto tem testes de regras com **Vitest** e de navegador com **Playwright**.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0A1F44?style=flat-square&logo=typescript&logoColor=1E90FF) ![Three.js](https://img.shields.io/badge/Three.js-0A1F44?style=flat-square&logo=threedotjs&logoColor=1E90FF) ![Node.js](https://img.shields.io/badge/Node.js-0A1F44?style=flat-square&logo=nodedotjs&logoColor=1E90FF) ![WebSocket](https://img.shields.io/badge/WebSocket-0A1F44?style=flat-square&logo=socketdotio&logoColor=1E90FF) ![Recast](https://img.shields.io/badge/Recast_Navigation-0A1F44?style=flat-square) ![Vitest](https://img.shields.io/badge/Vitest-0A1F44?style=flat-square&logo=vitest&logoColor=1E90FF) ![Playwright](https://img.shields.io/badge/Playwright-0A1F44?style=flat-square)
-
-### 🏎️ Alex Drivers W
-**Rali e corrida em 3D, para Windows e Android.** Neve, floresta e cidade, com chuva, neblina, tempestade e ciclo de dia e noite.
-
-- Modo carreira com história, oficina, melhorias e competições
-- Rivais em quatro dificuldades, vácuo, batidas e árvores que tombam
-- Corrida com amigos na rede local, no teclado, no controle ou no toque
-
-![JavaScript](https://img.shields.io/badge/JavaScript-0A1F44?style=flat-square&logo=javascript&logoColor=1E90FF) ![Three.js](https://img.shields.io/badge/Three.js-0A1F44?style=flat-square&logo=threedotjs&logoColor=1E90FF) ![Vite](https://img.shields.io/badge/Vite-0A1F44?style=flat-square&logo=vite&logoColor=1E90FF) ![Node.js](https://img.shields.io/badge/Node.js-0A1F44?style=flat-square&logo=nodedotjs&logoColor=1E90FF) ![Android](https://img.shields.io/badge/Android-0A1F44?style=flat-square&logo=android&logoColor=1E90FF) ![Windows](https://img.shields.io/badge/Windows-0A1F44?style=flat-square)
-
-### ⚔️ Delta Clash
-**Duelo 1 contra 1 em arena, em 2.5D com visual 8-bit.** Três lutadores, cada um com estilo, esquiva, passiva e golpe final.
-
-- Contra bots ou contra um amigo no mesmo Wi-Fi
-- Instala como app e vira APK para Android
-- Feito sem dependências: JavaScript puro e Node
-
-![JavaScript](https://img.shields.io/badge/JavaScript-0A1F44?style=flat-square&logo=javascript&logoColor=1E90FF) ![HTML5](https://img.shields.io/badge/HTML5-0A1F44?style=flat-square&logo=html5&logoColor=1E90FF) ![CSS](https://img.shields.io/badge/CSS-0A1F44?style=flat-square&logo=css&logoColor=1E90FF) ![PWA](https://img.shields.io/badge/PWA-0A1F44?style=flat-square&logo=pwa&logoColor=1E90FF) ![Android](https://img.shields.io/badge/Android-0A1F44?style=flat-square&logo=android&logoColor=1E90FF)
+> Repositório privado, em desenvolvimento.
 
 <img src="assets/rosas.svg" width="100%" alt="" />
 
-## 🧰 Outros projetos
+## 🧠 Além dos jogos
 
-| Projeto | O que é |
-|---|---|
-| [HackMemo](https://github.com/wallace-mht/hackmemo) | Assistente de memória para equipes de hackathon, por WhatsApp ou web |
-| [Navalha.co](https://github.com/wallace-mht/gerenciamento-de-filas) | Site de barbearia com fila por barbeiro, agenda e painel do dono |
-| [U.L.T.R.O.N](https://github.com/wallace-mht/U.L.T.R.O.N-Defnitivo) | Agente virtual para estudos de automação |
+### [HackMemo](https://github.com/wallace-mht/hackmemo) · TypeScript · Node.js · Gemini · Walrus Memory
+
+**Assistente de memória para equipes de hackathon.** A equipe manda decisões, bugs e ideias pelo **WhatsApp** ou pela web, e depois é só perguntar. Um back-end em **TypeScript** busca as lembranças certas no **Walrus Memory**, entrega ao **Gemini** para responder e guarda o que aprendeu, separado por usuário.
 
 <img src="assets/rosas.svg" width="100%" alt="" />
 
