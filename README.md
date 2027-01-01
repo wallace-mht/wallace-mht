@@ -1,52 +1,55 @@
-<h1 align="center">Olá, eu sou o Matheus Wallace </h1>
-<h3 align="center">Desenvolvedor Front-end | Graduando em Sistemas da Computação</h3>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=1E90FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Matheus+Wallace;Desenvolvedor+Front-end;Hackathons+%C2%B7+Interc%C3%A2mbio+na+China" alt="Olá, eu sou o Matheus Wallace" />
+  <br/>
+  <img src="assets/michael-kaiser-the-imperor.gif" width="440" alt="Michael Kaiser" />
+</div>
 
-<p align="center">
-<img align="rigth" alt="height="300px" src="mahoraga.gif">
-<h3 align="rigth"></h3>
+## Sobre mim
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/matheus-wallace-alves-cunha-64642239b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+<img align="right" src="assets/mahoraga.gif" width="170" alt="Roda do Mahoraga girando" />
+
+Desenvolvedor front-end e graduando em **Sistemas de Computação**. Construo interfaces modernas e responsivas com **React** e **Tailwind CSS**, e uso **Python** em back-end e automações. Em 2026 fiz **intercâmbio na China**, na **Universidade Normal de Fujian**, em Fuzhou, pelo programa **Piauí para o Mundo**. Tenho experiência em **hackathons**, onde aprendi a sair de uma ideia para um produto funcionando em pouco tempo e em equipe.
+
+- 🏆 Vencedor do **Piauí para o Mundo**, modalidade Universidade
+- 🌏 Intercâmbio na China: Universidade Normal de Fujian, Fuzhou (2026)
+- ⚡ Experiência em hackathons
+
+<br clear="right"/>
+
+## Stack
+
+<p>
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" />
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" />
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" />
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" />
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" />
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" />
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" />
 </p>
 
----
+## Projetos
 
-### Sobre mim
+| Projeto | O que é |
+|---|---|
+| [HackMemo](https://github.com/wallace-mht/hackmemo) | Assistente de memória para equipes de hackathon, por WhatsApp ou web |
+| [Navalha.co](https://github.com/wallace-mht/gerenciamento-de-filas) | Site de barbearia com fila por barbeiro, agenda e painel do dono |
+| [U.L.T.R.O.N](https://github.com/wallace-mht/U.L.T.R.O.N-Defnitivo) | Agente virtual para estudos de automação |
 
-Sou desenvolvedor front-end, atualmente cursando **Sistemas da Computação**. Trabalho principalmente com **React** e **Tailwind CSS** para construir interfaces modernas e responsivas, além de ter experiência com **Python** para lógica de back-end e automações.
+## Números do GitHub
 
-**Vencedor do Piauí para o Mundo**, na modalidade Universidade — um reconhecimento que reforça meu compromisso com projetos de impacto e inovação.
+<div align="center">
+  <img height="180" src="https://raw.githubusercontent.com/wallace-mht/wallace-mht/output/stats.svg" alt="Estatísticas" />
+  <img height="180" src="https://raw.githubusercontent.com/wallace-mht/wallace-mht/output/top-langs.svg" alt="Linguagens mais usadas" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/wallace-mht/wallace-mht/output/snake.svg" alt="Cobrinha das contribuições" />
+</div>
 
----
+## Contato
 
-### Stack principal
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-</p>
-
----
-
-### Formação
-
-- Graduando em **Sistemas da Computação**
-
----
-
-###  Conquistas
-
--  **Vencedor — Piauí para o Mundo** (modalidade Universidade)
-
----
-
-### 📬 Contato
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/matheus-wallace-alves-cunha-64642239b/" target="_blank">
-    <img src="https://img.shields.io/badge/-Matheus%20Wallace-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+<div align="center">
+  <a href="https://www.linkedin.com/in/matheus-wallace-alves-cunha-64642239b/"><img src="https://img.shields.io/badge/LinkedIn-0A1F44?style=for-the-badge&logo=linkedin&logoColor=1E90FF" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/mht_wallace/"><img src="https://img.shields.io/badge/Instagram-0A1F44?style=for-the-badge&logo=instagram&logoColor=1E90FF" alt="Instagram" /></a>
+  <a href="mailto:matheuswallacealves74@gmail.com"><img src="https://img.shields.io/badge/E--mail-0A1F44?style=for-the-badge&logo=gmail&logoColor=1E90FF" alt="E-mail" /></a>
+</div>
